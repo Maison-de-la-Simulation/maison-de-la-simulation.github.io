@@ -106,8 +106,7 @@ label: 'Scientific workshop'
         <td>09:45</td>
         <td>10:30</td>
         <td>
-          AI-Based Scientific Hypothesis Generation: Lessons Learned from Generating 100 Hypotheses
-          per Scientific Problems
+          Toward Mechanization of Science - How  SI (AI) will dramatically change how scientific research is done
         </td>
         <td>F. Cappello (ANL – USA)</td>
       </tr>
